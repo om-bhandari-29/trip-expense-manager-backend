@@ -3,6 +3,6 @@ const { upsertTrip } = require('../controllers/tripsController');
 
 const router = express.Router();
 
-router.put('/', upsertTrip);
+router.post('/', upsertTrip);
 
 module.exports = router;
